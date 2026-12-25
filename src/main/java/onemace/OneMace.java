@@ -19,6 +19,7 @@ public final class OneMace extends JavaPlugin implements Listener {
     @Override
     public void onEnable() {
         getServer().getPluginManager().registerEvents(this, this);
+        getServer().getPluginManager().registerEvents(new Extras(this), this);
     }
 
     private boolean crafted() { return getConfig().getBoolean("crafted"); }
