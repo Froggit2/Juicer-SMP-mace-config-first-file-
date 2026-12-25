@@ -1,4 +1,4 @@
-name: OneMace
+name: JuicerSMP
 version: '1.0'
 main: onemace.OneMace
 api-version: '26.4'
