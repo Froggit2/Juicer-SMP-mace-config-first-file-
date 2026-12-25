@@ -1,0 +1,11 @@
+name: OneMace
+version: '1.0'
+main: onemace.OneMace
+api-version: '26.4'
+commands:
+  onemace:
+    usage: /onemace <lock|reset>
+    permission: onemace.admin
+permissions:
+  onemace.admin:
+    default: op
